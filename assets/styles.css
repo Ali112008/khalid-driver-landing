@@ -222,6 +222,21 @@ button{font:inherit; color:inherit; background:none; border:0; cursor:pointer}
   .foot-grid{grid-template-columns:1.4fr 1fr 1fr; align-items:start}
 }
 
+@media (prefers-reduced-motion:no-preference){
+  html.theme-switching body,
+  html.theme-switching body *{
+    transition:color .18s ease, background-color .18s ease, border-color .18s ease, box-shadow .18s ease;
+  }
+  html.theme-switching body .btn{
+    transition:transform .12s ease, opacity .12s ease, color .18s ease, background-color .18s ease, border-color .18s ease, box-shadow .18s ease;
+  }
+  html.language-switching [data-i18n]{animation:language-switch-in .16s ease-out both}
+  @keyframes language-switch-in{
+    from{opacity:.9}
+    to{opacity:1}
+  }
+}
+
 @media (prefers-reduced-motion:reduce){
-  *{transition:none !important; scroll-behavior:auto !important}
+  *{transition:none !important; animation:none !important; scroll-behavior:auto !important}
 }
