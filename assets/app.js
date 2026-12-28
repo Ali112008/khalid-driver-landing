@@ -213,7 +213,7 @@ function applyLang(lang){
   var lb = document.getElementById('langBtn');
   if(lb){
     lb.textContent = lang === 'en' ? 'ع' : 'EN';
-    lb.setAttribute('aria-label', lang === 'en' ? 'العربية (ع)' : 'English (EN)');
+    lb.setAttribute('aria-label', lang === 'en' ? 'ع, التبديل للعربية' : 'EN, switch to English');
   }
   updateUrl(lang);
   if(uiInitialized && wasLang !== lang && !window.matchMedia('(prefers-reduced-motion: reduce)').matches){
